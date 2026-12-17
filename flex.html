@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex</title>
+  </head>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <style>
+    .container {
+      background-color: rgb(220, 203, 17);
+      border: 1px solid orangered;
+      /* width: 800px; */
+      /* height: 500px; */
+
+      display: flex;
+      align-items: center; /*cross axis*/
+      justify-content: center; /*main axis*/
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .box {
+      height: 100px;
+      min-width: 100px;
+      background-color: aquamarine;
+      border: 1px solid black;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="box">
+        box1
+        <i class="fa fa-home"></i>
+        <i class="far fa-star"></i>
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-youtube"></i>
+      </div>
+      <div class="box">
+        box2
+        <i class="fa fa-phone"></i>
+        <i class="fa fa-pencil"></i>
+      </div>
+      <div class="box">box3</div>
+      <div class="box">box4</div>
+      <!-- <div class="box">box5</div>
+      <div class="box">box6</div>
+      <div class="box">box7</div>
+      <div class="box">box8</div> -->
+    </div>
+  </body>
+</html>

@@ -22,7 +22,6 @@ h1 {
 /* Properties */
 /* color and background */
 p {
-  color: rgb(175, 80, 99);
   color: #ffffff;
   background-color: #052e4a;
   text-align: justify;
@@ -48,7 +47,7 @@ h2 {
   font-family: "Courier New", Courier, monospace;
   font-weight: 600;
   font-style: italic;
-  font-size: 1.5rem;
+  font-size: 1rem;
 }
 
 /* box model */
@@ -94,4 +93,68 @@ h1 {
   position: absolute;
   bottom: 10px;
   right: 10px;
+}
+
+/* Lists */
+ul {
+  list-style: square;
+}
+
+ol {
+  list-style-type: number;
+}
+
+/* Pseudo class */
+.link {
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+  color: red;
+}
+
+.click-me:hover {
+  background-color: blue;
+}
+
+.click-me:active {
+  background-color: #ea7d7d;
+}
+
+.input:focus {
+  background-color: green;
+}
+
+.input:disabled {
+  background-color: grey;
+}
+
+.input:required {
+  border: 1px solid red;
+}
+
+ul li:first-child {
+  color: green;
+}
+
+ul li:last-child {
+  color: gold;
+}
+
+ul li:nth-child(3) {
+  color: blue;
+}
+
+ol li:nth-child(2n-1) {
+  color: turquoise;
+}
+
+/* Units: px (pixel), em (relative to parent), rem (relative to root), vh (view height), vw(view width), in (inch), cm (centimeter), % (percentage) */
+:root {
+  font-size: 16px;
+}
+
+.unit {
+  font-size: 2rem;
 }
