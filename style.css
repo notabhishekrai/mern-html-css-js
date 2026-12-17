@@ -1,0 +1,97 @@
+/* element selector */
+h1 {
+  color: red;
+}
+
+h1 {
+  color: green;
+}
+
+/* class name */
+
+.title {
+  color: blue;
+}
+
+/* id selector */
+
+#heading {
+  color: orange;
+}
+
+/* Properties */
+/* color and background */
+p {
+  color: rgb(175, 80, 99);
+  color: #ffffff;
+  background-color: #052e4a;
+  text-align: justify;
+  text-decoration: overline wavy;
+  text-transform: capitalize; /*uppercase, lowercase, capitalize*/
+  line-height: 2;
+}
+
+/* Text properties */
+h1 {
+  text-align: center; /*left, right, center, justify*/
+  text-decoration: line-through; /*underline, overline, line-through, wavy, dotted, solid*/
+  word-spacing: 20px;
+  letter-spacing: 5px;
+}
+
+h2 {
+  text-shadow: 10px 0px 5px #0771b8; /*horizontal, vertical spread color*/
+}
+
+/* font properties */
+.font {
+  font-family: "Courier New", Courier, monospace;
+  font-weight: 600;
+  font-style: italic;
+  font-size: 1.5rem;
+}
+
+/* box model */
+.box {
+  background-color: #e01818;
+  height: 200px;
+  width: 300px;
+  margin-inline: 20px;
+  margin-block: 40px;
+  border: 10px solid black; /*size type color*/
+  padding: 20px;
+}
+
+/* display properties */
+h1 {
+  display: block; /*inline block inline-block none grid flex*/
+  background-color: #7dc0ed;
+  opacity: 0.4;
+}
+
+/* positional properties */
+.box {
+  position: fixed; /*static fixed absolute relative sticky*/
+  z-index: -1;
+  top: 0;
+  left: 0;
+}
+
+.card {
+  background-color: red;
+  height: 300px;
+  width: 200px;
+  position: relative;
+  padding: 10px;
+  box-shadow: 2px 4px 10px #ea7d7d; /*horizontal vertical spread color*/
+  border-radius: 10px;
+}
+
+.card-item {
+  background-color: blue;
+  height: 100px;
+  width: 100px;
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+}
