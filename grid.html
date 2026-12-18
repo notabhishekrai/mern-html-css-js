@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid</title>
+    <style>
+      .box {
+        height: 100px;
+        min-width: 100px;
+        background-color: aquamarine;
+        border: 1px solid black;
+      }
+
+      .box.one {
+        height: 150px;
+      }
+
+      .gridbox {
+        border: 1px solid;
+        padding: 1rem;
+        background-color: cadetblue;
+
+        /* grid */
+        display: grid;
+        /* grid-template-columns: 1fr 1fr 1fr 1fr; */
+        /* grid-template-columns: repeat(3, 1fr); */
+        /* grid-template-areas:
+          "one one one"
+          "two three four"
+          "two five ."
+          "six seven eight"; */
+        gap: 1rem;
+      }
+
+      /* .one {
+        grid-area: one;
+      }
+
+      .two {
+        grid-area: two;
+      }
+
+      .three {
+        grid-area: three;
+      }
+
+      .four {
+        grid-area: four;
+      }
+
+      .five {
+        grid-area: five;
+      }
+
+      .six {
+        grid-area: six;
+      }
+
+      .seven {
+        grid-area: seven;
+      }
+
+      .eight {
+        grid-area: eight;
+      } */
+
+      .gridbox {
+        grid-template-columns: 1fr;
+        grid-template-areas: none;
+      }
+
+      /* tablet size */
+
+      @media (min-width: 481px) {
+        .gridbox {
+          grid-template-columns: 1fr 1fr;
+        }
+        .box {
+          font-size: 1.5rem;
+        }
+      }
+
+      /* large tablet size */
+      @media (min-width: 769px) {
+        .gridbox {
+          grid-template-columns: 1fr 1fr 1fr;
+        }
+        .box {
+          font-size: 2rem;
+        }
+      }
+
+      /* desktop size */
+      @media (min-width: 1201px) {
+        .gridbox {
+          grid-template-columns: repeat(4, 1fr);
+        }
+        .box {
+          font-size: 3rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="gridbox">
+      <div class="box one">box1</div>
+      <div class="box two">box2</div>
+      <div class="box three">box3</div>
+      <div class="box four">box4</div>
+      <div class="box five">box5</div>
+      <div class="box six">box6</div>
+      <div class="box seven">box7</div>
+      <div class="box eight">box8</div>
+    </div>
+  </body>
+</html>

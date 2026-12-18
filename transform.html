@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transform</title>
+    <style>
+      .box {
+        height: 100px;
+        width: 100px;
+        border: 1px solid;
+        background: linear-gradient(to bottom, red 50%, blue, green);
+        transform: translate(50px, 40px) rotate(45deg) scale(1.5) skewY(15deg);
+
+        transition: all 0.5s ease-out;
+      }
+
+      .box:hover {
+        transform: translate(0, 0) rotate(0) scale(1) skewY(0);
+        background-color: red;
+      }
+
+      .box-two {
+        height: 200px;
+        width: 200px;
+        margin-top: 10rem;
+        background-color: red;
+        animation: my_animation 10s ease-in-out;
+      }
+
+      .circle {
+        background: radial-gradient(red, blue 40%, green);
+        height: 100px;
+        width: 100px;
+        background-color: aqua;
+        border-radius: 50%;
+        margin-top: 5rem;
+        animation: pulse 1s ease-in-out infinite;
+      }
+
+      @keyframes my_animation {
+        0% {
+          transform: translate(0, 0) scale(1);
+          background-color: yellow;
+        }
+
+        20% {
+          transform: translate(200px, 0) scale(1.5);
+          background-color: green;
+        }
+
+        50% {
+          transform: translate(200px, 200px) scale(2);
+          background-color: brown;
+        }
+        80% {
+          transform: translate(0, 200px) scale(0.5);
+          background-color: blue;
+        }
+        100% {
+          transform: translate(0, 0) scale(1);
+          background-color: red;
+        }
+      }
+
+      @keyframes pulse {
+        0% {
+          transform: scale(1);
+        }
+
+        30% {
+          transform: scale(1.5);
+        }
+        50% {
+          transform: scale(1.25);
+        }
+        80% {
+          transform: scale(1.5);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">Box</div>
+    <div class="box-two">Box 2</div>
+    <div class="circle"></div>
+  </body>
+</html>

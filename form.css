@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* variables */
+:root {
+  --primary-color: #286291;
+  --secondary-color: #126a54;
+  --text-color: #1a1b1c;
+  --heading-large: 2.5rem;
+  --heading-small: 1.5rem;
+}
+
+form {
+  width: 50%;
+  margin-inline: auto;
+  /* margin-block: 2rem; */
+  border: 1px solid #efefef;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  background-color: #efefef;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  border: 1px solid var(--primary-color);
+  border-radius: 5px;
+  font-size: 20px;
+  padding: 0.25rem 1rem;
+  margin-top: 0.25rem;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
+
+label {
+  font-family: sans-serif;
+  font-size: 0.8rem;
+  text-transform: capitalize;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+}
+
+input[type="submit"] {
+  background-color: greenyellow;
+  cursor: pointer;
+}
+
+input[type="reset"] {
+  background-color: red;
+  cursor: pointer;
+}
+
+h1 {
+  color: var(--primary-color);
+  font-size: var(--heading-large);
+  margin-block: 1rem;
+}
+
+.container {
+  background-image: url("https://codetheweb.blog/assets/img/posts/css-advanced-background-images/cover.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right;
+}
