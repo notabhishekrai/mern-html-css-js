@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style type="text/tailwindcss">
+      .card {
+        @apply border-4 w-full h-32 border-red-500 rounded-xl;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      class="border-4 w-24 h-16 border-red-500 rounded-xl ml-5 mt-5 mb-10 sticky top-0 z-10"
+    >
+      Sticky box
+    </div>
+    <!-- text colors, background colors, linear gradient -->
+    <h1 class="text-red-600 bg-red-100">Hello World</h1>
+    <h2 class="text-blue-800 bg-green-50">Heading 2</h2>
+    <!-- custom color uses square brackets []  -->
+    <h2 class="text-[#4f46e5] bg-[#fbfbfb]">Custome color text</h2>
+    <h2 class="bg-gradient-to-r from-red-500 to-blue-400">
+      Gradient background
+    </h2>
+
+    <!-- text styling -->
+    <!-- text alignment: text-{alignment}, left,right,center,justify -->
+    <!-- text decoration: underline, overline, line-through | decoration-wavy decoration-dotted decoration-solid-->
+    <!-- text transformation: uppercase, lowercase, capitalize -->
+    <!-- letterspacing: tight, normal, wide, widest -->
+    <!-- Font-size: xs, sm, md, lg, xl, 2xl,..... 9xl -->
+    <!-- Font weight: font-{weight} | light, medium, semibold, bold, black -->
+    <h1
+      class="text-center underline uppercase tracking-widest text-5xl font-black hover:overline"
+    >
+      Text styles
+    </h1>
+    <p class="text-justify text-xl font-light italic">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident
+      voluptatum cumque nemo eos tenetur assumenda tempora libero esse beatae.
+      Deleniti nihil est amet quaerat facilis. Impedit officia, iure ex
+      laboriosam totam sit dolores vitae voluptatibus quod eius exercitationem!
+      Eos minima, officiis laudantium nisi aliquid porro quae, consequuntur
+      atque dignissimos, corrupti cupiditate voluptate alias consequatur et
+      provident numquam! Maiores maxime atque nobis fuga et. Nemo distinctio, ea
+      iusto saepe vero praesentium quod corporis atque magnam totam commodi et
+      ipsa recusandae quos culpa! Corrupti inventore pariatur excepturi odio
+      dolorum perspiciatis atque officiis praesentium culpa molestias, earum
+      velit sequi aliquid voluptas deserunt at modi. Dignissimos dolor fuga in
+      eum explicabo dicta unde modi aliquid voluptates voluptatem, voluptatum ex
+      eaque libero corporis quae quis praesentium provident esse reiciendis vel
+      totam ipsum veniam fugit! Impedit, autem unde libero nam consequuntur
+      eaque incidunt non fuga, tempora maxime doloremque quaerat itaque
+      temporibus atque sint, quisquam omnis delectus eos ea sequi architecto
+    </p>
+
+    <!-- box model properties -->
+    <!-- margin: m -->
+    <!-- padding: p -->
+    <!-- height: h -->
+    <!-- width: w -->
+    <!-- Direction: top: t, bottom: b, left: l, right: r, horizontal: x, vertical: y -->
+    <!-- unit: 1,2,3,.....10, 12,14, 16, 18,..... -->
+    <div class="h-52 w-52 bg-red-200 mx-auto my-5 p-4">Box</div>
+    <h2>hello world</h2>
+
+    <!-- border: border-{unit}, border-{color}-{shade} -->
+    <!-- border-radius: rounded-{size} | xs, sm, md, lg, xl, 2xl, 3xl,.... 9xl -->
+    <div class="border-4 w-52 h-52 border-red-500 rounded-xl ml-5 mt-5">
+      Box
+    </div>
+
+    <!-- responsive: xs (mobile), sm (tablet), md(tablet), lg(laptop), xl(desktop), 2xl(tv) -->
+    <h1
+      class="text-sm font-semibold sm:text-3xl dark:text-white dark:bg-slate-800"
+    >
+      Responsive Heading
+    </h1>
+
+    <!-- display: block, inline, flex, grid, inline-block, hidden -->
+    <!-- align-items: items-{alignment} | center, start, end -->
+    <!-- justify-content: justify-{alignment} | center, start, between, around, evenly -->
+    <div class="flex items-start justify-center gap-4">
+      <div
+        class="border-4 w-24 h-32 border-red-500 rounded-xl ml-5 mt-5 shadow-xl shadow-green-100"
+      >
+        Box
+      </div>
+      <div class="border-4 w-24 h-20 border-red-500 rounded-xl ml-5 mt-5">
+        Box
+      </div>
+      <div class="border-4 w-24 h-16 border-red-500 rounded-xl ml-5 mt-5">
+        Box
+      </div>
+      <div class="border-4 w-24 h-24 border-red-500 rounded-xl ml-5 mt-5">
+        Box
+      </div>
+      <div class="border-4 w-24 h-24 border-red-500 rounded-xl ml-5 mt-5">
+        Box
+      </div>
+    </div>
+
+    <!-- grid -->
+
+    <div
+      class="grid mt-60 mb-10 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 items-start justify-items-center gap-4"
+    >
+      <div class="card">Box</div>
+      <div class="card">Box</div>
+      <div class="card">Box</div>
+      <div class="card">Box</div>
+      <div class="card">Box</div>
+    </div>
+
+    <!-- position: relative, absolute, fixed, sticky -->
+    <!-- top, bottom, left, right -->
+    <div
+      class="border-4 w-24 h-16 border-red-500 rounded-xl ml-5 mt-5 mb-10 fixed bottom-0 right-0"
+    >
+      Positional box
+    </div>
+  </body>
+</html>
